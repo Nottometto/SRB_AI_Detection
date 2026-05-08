@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # TAPPAS CORE Definitions
-CORE_VENV_NAME="venv_hailo_rpi5_examples"
+CORE_VENV_NAME="hailo_env"
 CORE_REQUIRED_VERSION=("3.29.1" "3.30.0")
 
 # TAPPAS Definitions
