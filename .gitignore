@@ -165,3 +165,4 @@ resources/*.so
 
 tmp/
 hailo_env/
+*.jpg
