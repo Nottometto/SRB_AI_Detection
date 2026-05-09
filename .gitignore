@@ -161,3 +161,7 @@ venv_hailo_rpi5_examples/*
 resources/*.mp4
 resources/*.hef
 resources/*.so
+
+
+tmp/
+hailo_env/
